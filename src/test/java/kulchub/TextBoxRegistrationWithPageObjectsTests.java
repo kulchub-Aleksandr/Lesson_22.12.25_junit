@@ -1,7 +1,6 @@
 package kulchub;
 
 
-import com.codeborne.selenide.Configuration;
 import kulchub.pages.TextBoxRegistrationPage;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
